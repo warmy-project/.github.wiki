@@ -24,7 +24,7 @@ Olá! Bem-vindo(a) ao teste técnico para a posição de Designer de UX no proje
 - Sinta-se à vontade para utilizar ferramentas de design de sua preferência.
 - Apresente seus resultados de forma clara e organizada.
 - Escolha a plataforma da sua preferência.
-- Envio os links para o e-mail [projeto.warmy@gmail.com](mailto:projeto.warmy@gmail.com)
+- Envio os links ou arquivos para o e-mail [projeto.warmy@gmail.com](mailto:projeto.warmy@gmail.com)
 
 Agradecemos seu interesse em fazer parte do projeto de doação de agasalhos e desejamos boa sorte! Se tiver alguma dúvida durante o teste, não hesite em entrar em contato conosco.
 
