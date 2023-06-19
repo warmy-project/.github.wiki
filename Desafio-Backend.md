@@ -21,6 +21,7 @@ Neste teste, vamos avaliar suas habilidades em desenvolvimento backend utilizand
 - Utilize o Prisma para definir e interagir com o banco de dados Postgres. Certifique-se de configurar corretamente a conexão com o banco de dados.
 - Priorize a organização e a clareza do código, seguindo as melhores práticas de desenvolvimento.
 - Documente as rotas disponíveis na API e os parâmetros esperados em cada uma.
+- Prazo de 7 dias para entrega do desafio
 
 ## Critérios de Avaliação
 
